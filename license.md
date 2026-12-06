@@ -188,6 +188,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Left 4 Dead 2 · Updated 2026-12-05 · Shared under the MIT License*
+*Left 4 Dead 2 · Updated 2026-12-06 · Shared under the MIT License*
 
-<!-- updated 2026-12-05 -->
+<!-- updated 2026-12-06 -->
